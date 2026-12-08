@@ -113,7 +113,7 @@ $estado = $_GET['estado'] ?? '';
 <body>
     <header class="encabezado">
         <div class="contenido-encabezado">
-            <p class="etiqueta">GPDS</p>
+            <p>Prueba de despliegue automático exitosa - Versión 1.1</p>
 
             <h1>INVENTARIO</h1>
 
