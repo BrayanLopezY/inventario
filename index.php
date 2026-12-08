@@ -115,7 +115,7 @@ $estado = $_GET['estado'] ?? '';
         <div class="contenido-encabezado">
             <p>Prueba de despliegue automático exitosa - Versión 1.2</p>
 
-            <h1>INVENTARIO</h1>
+            <h1>INVENTARIO BRAYAN</h1>
 
             <p>Registro y consulta de productos</p>
         </div>
